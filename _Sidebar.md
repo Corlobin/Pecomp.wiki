@@ -1,4 +1,4 @@
-[1. Projeto detalhado](https://github.com/Corlobin/Pecomp/wiki)   
+[1. Inicio](https://github.com/Corlobin/Pecomp/wiki)   
 [2. Projeto detalhado](https://github.com/Corlobin/Pecomp/wiki/Projeto-detalhado)   
 [3. Gestão de requisitos](https://github.com/Corlobin/Pecomp/wiki/Gest%C3%A3o-de-Requisitos)   
 [4. Gestão de projetos](https://github.com/Corlobin/Pecomp/wiki/Gest%C3%A3o-de-Requisitos)   
