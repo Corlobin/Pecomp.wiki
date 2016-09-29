@@ -1,1 +1,1 @@
-Copyright 2016 - Antonio e Hanna
+Copyright 2016 - Antonio e Hanna | Todos os direitos reservados.
