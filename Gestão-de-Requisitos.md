@@ -63,9 +63,22 @@ RNF05|Todos os dados de entrada devem ser validados pelo sistema|Alta|-
 RNF06|O jogo deve ser de fácil manutenção|Alta|-
 RNF07|O sistema poderá sofrer mudanças de banco de dados|Média|-
 
+## Regras de negócio
+
+Uma empresa pode funcionar sem software, mas, nenhuma empresa sobrevive sem suas regras de negócio. As regras de negócio são as regras que redigem a empresa. Na pecomp não é diferente.
+
+
+Identificador | Descrição  
+--------------|-----------
+RN01|O numero máximo de questões do simulado geral deve ser exatamente igual ao número de questões da Poscomp
+RN02|Um aluno só pode se cadastrar uma unica vez utilizando o seu email, sem repetições
+RN03|Todas os livros e apostilas contidas na plataforma devem ser de livre acesso e open source
+
 
 ## Diagrama para exemplificar o domínio
 
 O diagrama para exemplificar o dominio escolhido foi o Diagrama de Casos de Uso do sistema.   
 
+## Matriz de rastreabilidade
 
+....
