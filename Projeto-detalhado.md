@@ -16,7 +16,7 @@ As personas do projeto são basicamente aquelas pessoas que possuem mais interes
 
     | Persona | Descrição
 :---------------:|:---------:|:----------:
-<img src="https://github.com/Corlobin/Pecomp/blob/master/Website/Imagens/Student-3-icon.png" width="120">| Estudantes de graduação | São estudantes de curso de computação (Sistemas de Informação, Ciência da Computação, Engenharia da Computação, outros) que, ja na graduação, demonstram interesse pela área de pesquisa e desejam ingressar em um programa de mestrado para continuar sua vida acadêmica.
+<img src="https://github.com/Corlobin/Pecomp/blob/master/Website/Imagens/Student-3-icon.png" width="240">| Estudantes de graduação | São estudantes de curso de computação (Sistemas de Informação, Ciência da Computação, Engenharia da Computação, outros) que, ja na graduação, demonstram interesse pela área de pesquisa e desejam ingressar em um programa de mestrado para continuar sua vida acadêmica.
      
 
 
