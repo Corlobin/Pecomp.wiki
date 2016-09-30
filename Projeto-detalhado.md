@@ -1,3 +1,6 @@
+**Projeto:** Pecomp  
+**Responsáveis:** Antonio Ricardo Alexandre Brasil e Hanna Tatila de Sousa
+
 ### Sumário
 
 1. [Introdução](https://github.com/Corlobin/Pecomp/wiki/Projeto-detalhado#introdu%C3%A7%C3%A3o)
