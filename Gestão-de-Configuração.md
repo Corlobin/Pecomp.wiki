@@ -1,4 +1,8 @@
+**Projeto:** Pecomp  
+**Responsáveis:** Antonio Ricardo Alexandre Brasil e Hanna Tatila de Sousa
+
 ## Sumário
+
 
 <ol>
     <li> <a href="https://github.com/Corlobin/Pecomp/wiki/Gest%C3%A3o-de-Configura%C3%A7%C3%A3o#introdu%C3%A7%C3%A3o">Introdução</a>
