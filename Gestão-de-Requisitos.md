@@ -1,5 +1,3 @@
-#Documentação de Definição de Requisitos
-
 **Projeto:** Pecomp  
 **Responsáveis:** Antonio Ricardo Alexandre Brasil e Hanna Tatila de Sousa
 
