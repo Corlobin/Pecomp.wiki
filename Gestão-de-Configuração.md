@@ -58,7 +58,7 @@
 
 ## Introdução
 
-A gerência de configuração surgiu da necessidade de controlar as modificações realizadas nos softwares por meio de métodos e ferramentas, ela tem como objetivo aumentar a produtividade e diminuir os erros cometidos durante a evolução. Ela controla e notifica inúmeras correções, extensões e adaptações aplicadas durante todo ciclo de vida de um software, desde a sua fase inicial, onde todo o planejamento é realizado até a sua fase final, dependendo do ciclo, onde ocorre a manutenção deste. 
+A gerência de configuração surgiu da necessidade de controlar as modificações realizadas nos softwares por meio de métodos e ferramentas, ela tem como objetivo aumentar a produtividade e diminuir os erros cometidos durante a evolução, bem como controlar e notificar as inúmeras correções, extensões e adaptações aplicadas durante todo ciclo de vida de um software, desde a sua fase inicial, onde todo o planejamento é realizado até a sua fase final.
 
 ### Objetivos
 
