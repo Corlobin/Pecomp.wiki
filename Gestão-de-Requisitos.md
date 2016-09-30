@@ -77,7 +77,9 @@ RN03|Todas os livros e apostilas contidas na plataforma devem ser de livre acess
 
 ## Diagrama para exemplificar o domínio
 
-O diagrama para exemplificar o dominio escolhido foi o Diagrama de Casos de Uso do sistema.   
+O diagrama escolhido para exemplificar o domínio foi o Diagrama de Casos de Uso do sistema. 
+
+![Caso de Uso - Pecomp](https://github.com/Corlobin/Pecomp/blob/master/Website/Imagens/CasoDeUso.png)  
 
 ## Matriz de rastreabilidade
 
