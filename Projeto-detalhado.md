@@ -1,3 +1,13 @@
+### Sumário
+
+1. [Introdução](https://github.com/Corlobin/Pecomp/wiki/Projeto-detalhado#introdu%C3%A7%C3%A3o)
+2. [Diagramas para exemplificar a solução](https://github.com/Corlobin/Pecomp/wiki/Projeto-detalhado#diagramas-para-exemplificar-a-solu%C3%A7%C3%A3o)
+3. [Personas](https://github.com/Corlobin/Pecomp/wiki/Projeto-detalhado#personas)
+4. [Definição da arquitetura de software](https://github.com/Corlobin/Pecomp/wiki/Projeto-detalhado#defini%C3%A7%C3%A3o-da-arquitetura-de-software)
+5. [Descrição da tecnologia utilizada](https://github.com/Corlobin/Pecomp/wiki/Projeto-detalhado#descri%C3%A7%C3%A3o-da-tecnologia-utilizada)
+6. [Telas do sistema](https://github.com/Corlobin/Pecomp/wiki/Projeto-detalhado#telas-do-sistema)
+7. [Descrição dos padrões utilizados](https://github.com/Corlobin/Pecomp/wiki/Projeto-detalhado#descri%C3%A7%C3%A3o-dos-padr%C3%B5es-de-projeto-utilizados)
+
 ### Introdução
 
 Este documento apresenta tem como objetivo apresentar um _breview_ de como o projeto está estruturado, desde os diagramas desenvolvidos utilizando a línguagem UML até as descrições dos padrões escolhidos para o projeto.
