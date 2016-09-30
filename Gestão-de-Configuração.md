@@ -98,7 +98,7 @@ Os itens de configuração, com exceção aos itens referentes ao ambiente de de
 A geração dos códigos dos projetos serão mantidos em uma biblioteca controlada pela gerência de configuração de software, com o auxilio do versionador de código Git e repositório GitHub.com onde todos os códigos e documentos estarão disponíveis de forma online.    
 	O caminho definido para o armazenamento dos códigos a serem controlados estarão no computador pessoal de cada usuário, e estes, terão acesso a um repositório no github onde toda modificação a ser realizada poderá ser baixada. Toda modificação realizada no codigo será validada pelo “Travis”. Travis é um framework para validação de código da qual ele compila e verifica se há falhas no código. O repositório esta dividido em dois branches o master e o wiki.   
 
-1. **Src**: source com o código fonte do software;
+1. **Master**: source com o código fonte do software;
 2. **Wiki**: responsável por armazenar todo o conteúdo explicando o projeto
 
 ### Geração de baseline
