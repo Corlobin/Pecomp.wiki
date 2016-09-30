@@ -16,13 +16,31 @@ As personas do projeto são basicamente aquelas pessoas que possuem mais interes
 
     | Persona | Descrição
 :---------------:|:---------:|:----------:
-<img src="https://github.com/Corlobin/Pecomp/blob/master/Website/Imagens/Students-512.png" width="240">| Estudantes de graduação | São estudantes de curso de computação (Sistemas de Informação, Ciência da Computação, Engenharia da Computação, outros) que, ja na graduação, demonstram interesse pela área de pesquisa e desejam ingressar em um programa de mestrado para continuar sua vida acadêmica.
-<img src="https://github.com/Corlobin/Pecomp/blob/master/Website/Imagens/download%201.png" width="240">| Mestrandos e mestres | Como a prova é necessaria para realizar o doutorado, esses estudantes podem utilizar a ferramenta para testar seus conhecimentos e assim, entrar em um programa de doutorado.     
-<img src="https://raw.githubusercontent.com/Corlobin/Pecomp/master/Website/Imagens/Icons8-Windows-8-Science-University.ico" width="240">| Universidades  | Universidades podem analisar o desempenho dos seus estudantes, descobrindo em quais materias eles estão indo mal ou bem e realizar ações de mitigação para melhorar o ensino.     
+<img src="https://github.com/Corlobin/Pecomp/blob/master/Website/Imagens/Students-512.png" width="240">| Estudantes de graduação | São estudantes de curso de computação (Sistemas de Informação, Ciência da Computação, Engenharia da Computação, outros) que, ja na graduação, demonstram interesse pela área de pesquisa e desejam ingressar em um programa de mestrado para continuar sua vida acadêmica. Objetivos: passar em um programa de mestrado acadêmico ou profissional.
+<img src="https://github.com/Corlobin/Pecomp/blob/master/Website/Imagens/download%201.png" width="240">| Mestrandos e mestres | Como a prova é necessaria para realizar o doutorado, esses estudantes podem utilizar a ferramenta para testar seus conhecimentos e assim, entrar em um programa de doutorado. Objetivos: avaliar o seu conhecimento para ingresso em um programa de doutorado.
+<img src="https://raw.githubusercontent.com/Corlobin/Pecomp/master/Website/Imagens/Icons8-Windows-8-Science-University.ico" width="240">| Universidades  | Universidades podem analisar o desempenho dos seus estudantes, descobrindo em quais materias eles estão indo mal ou bem e realizar ações de mitigação para melhorar o ensino. Objetivos: analisar o desempenho de alunos das universidades.
 
 ### Definição da arquitetura de software
+A escolha da arquitetura de software utilizando métodos ágeis é bem difícil, uma vez que todos as pessoas técnicas foram ensinadas a pensar na arquitetura de um software antes do início do projeto, a métodologia ágil exige que toda a equipe técnica refine a arquitetura a cada iteração. Em sua maioria, as métodologias ágeis abraçam o escopo flexível, que por consequência trazem requisitos não funcionais e atributos de qualidade flexíveis no mesmo grau. 
+Outro ponto a ser pensado é que, a métodologia ágil exige que seja feita entregas parciais do software. Nem sempre se tem o tempo necessário para implementar toda a arquitetura necessária para todo o projeto logo na primeira interação. 
 
-### Descrição da tecnologia utiliza
+Em contra partida, a arquitetura de software em um projeto ágil exige que sua arquitetura seja incrementada durante as interações do seu projeto, uma vez que o detalhamento dos requisitos não funcionais do projeto ocorre o tempo todo. 
+
+Desse modo, a arquitetura escolhida para o desenvolvimento do sistema Pecomp foi a [arquitetura evolucionaria](http://imasters.com.br/artigo/18469/arquitetura-da-informacao/arquitetura-evolucionaria-e-design-emergente-consideracoes-e-tecnicas-para-arquitetura-agil?trace=1519021197&source=single). 
+  
+
+### Descrição da tecnologia utilizada
+
+    | Descrição
+--------|----------
+Java | Línguagem de programação do sistema
+GitHub| Versionador e controlador de mudanças de código
+Travis| Validador de código	
+Cucumber| Framework de teste para testes de software 	
+Postgre SQL| Banco de Dados, versão 8.4	
+NetBeansIDE | IDE de desenvolvimento	
+Facelets  | Gerênciador de templates open source
+Primefaces  | UI Framework para Java EE
 
 ### Telas do sistema
 
@@ -116,5 +134,12 @@ Página contendo o perfil do usuário. Nessa página, o usuário poderá realiza
 
 
 ### Descrição dos padrões de projeto utilizados
+
+Os padrões de projetos a serem utilizados no sistema estão descritos no [Enterprise Application Architecture](http://martinfowler.com/eaaCatalog/).  São eles:
+
+1. [Lazy load](http://martinfowler.com/eaaCatalog/lazyLoad.html)
+2. [Facade](http://martinfowler.com/eaaCatalog/remoteFacade.html)
+3. [Session state](http://martinfowler.com/eaaCatalog/clientSessionState.html)
+4. [Singleton]()
 
 
