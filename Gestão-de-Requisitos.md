@@ -58,7 +58,7 @@ RF19|O sistema deve permitir que o administrador cadastre novas questões no web
 Identificador | Descrição | Prioridade | Depende
 --------------|-----------|------------|---------
 RNF01|O sistema deve ser desenvolvido para web.|Alta|-
-RNF02|A persistência das informações deve ser implementada, em um primeiro momento, em um Sistema Gerenciador de Bancos de Dados Relacionais (SGBDR) livre (Postgres ou MySQL).|-
+RNF02|A persistência das informações deve ser implementada, em um primeiro momento, em um Sistema Gerenciador de Bancos de Dados Relacionais (SGBDR) livre (Postgres ou MySQL).|Alta|-
 RNF03|O sistema deve ser desenvolvido em Java. |Alta|-
 RNF04|O software deve ter controle de versão no github|Alta|-
 RNF05|Todos os dados de entrada devem ser validados pelo sistema|Alta|-
@@ -72,9 +72,9 @@ Uma empresa pode funcionar sem software, mas, nenhuma empresa sobrevive sem suas
 
 Identificador | Descrição  
 --------------|-----------
-RN01|O numero máximo de questões do simulado geral deve ser exatamente igual ao número de questões da Poscomp
-RN02|Um aluno só pode se cadastrar uma unica vez utilizando o seu email, sem repetições
-RN03|Todas os livros e apostilas contidas na plataforma devem ser de livre acesso e open source
+RN01|O número máximo de questões do simulado geral deve ser exatamente igual ao número de questões da Poscomp.
+RN02|Um aluno só pode se cadastrar uma única vez utilizando o seu e-mail, sem repetições.
+RN03|Todas os livros e apostilas contidas na plataforma devem ser de livre acesso e open source.
 
 
 ## Diagrama para exemplificar o domínio
