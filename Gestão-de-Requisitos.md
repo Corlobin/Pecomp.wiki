@@ -48,6 +48,8 @@ RF14|O sistema deve gerar um ranking com o desempenho de todos os  usuários do
 RF15|O sistema deve gerar um ranking com o desempenho dos usuários agrupados por Instituição.|Média|RF02, RF13
 RF16|O sistema deve permitir que os usuários visualizem  o perfil de outros usuários.|Baixa|RF02, RF01
 RF17|O sistema deve permitir que o administrador do sistema poste notícias no website.|Alta|RF02
+RF18|O sistema deve permitir que o administrador insira novos conteúdos no website.|Alta|RF02
+RF19|O sistema deve permitir que o administrador cadastre novas questões no website.|Alta|RF02
    
 
 
