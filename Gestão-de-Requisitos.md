@@ -3,11 +3,15 @@
 **Projeto:** Pecomp  
 **Responsáveis:** Antonio Ricardo Alexandre Brasil e Hanna Tatila de Sousa
 
-## Registro de Alterações
+### Sumário
 
-Versão | Responsável     | Data       | Alterações
--------|-----------------|------------|-----------
-1.0    | Antonio e Hanna | 22-09-2016 | Documentação inicial
+1. [Introdução](https://github.com/Corlobin/Pecomp/wiki/Gest%C3%A3o-de-Requisitos#introdu%C3%A7%C3%A3o)
+2. [Apresentação](https://github.com/Corlobin/Pecomp/wiki/Gest%C3%A3o-de-Requisitos#apresenta%C3%A7%C3%A3o)
+3. [Requisitos de usuário](https://github.com/Corlobin/Pecomp/wiki/Gest%C3%A3o-de-Requisitos#requisitos-de-usu%C3%A1rio)
+4. [Requisitos não funcionais](https://github.com/Corlobin/Pecomp/wiki/Gest%C3%A3o-de-Requisitos#requisitos-n%C3%A3o-funcionais)
+5. [Regras de negócio](https://github.com/Corlobin/Pecomp/wiki/Gest%C3%A3o-de-Requisitos#regras-de-neg%C3%B3cio)
+6. [Diagrama para exemplificar o domínio](https://github.com/Corlobin/Pecomp/wiki/Gest%C3%A3o-de-Requisitos#diagrama-para-exemplificar-o-dom%C3%ADnio)
+7. [Matriz de rastreabilidade](https://github.com/Corlobin/Pecomp/wiki/Gest%C3%A3o-de-Requisitos#matriz-de-rastreabilidade)
 
 
 ### Introdução
