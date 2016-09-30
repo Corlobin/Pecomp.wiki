@@ -1,3 +1,55 @@
+## Sumário
+
+<ol>
+    <li> <a href="https://github.com/Corlobin/Pecomp/wiki/Gest%C3%A3o-de-Configura%C3%A7%C3%A3o#introdu%C3%A7%C3%A3o">Introdução</a>
+        <ol>
+            <li><a href="https://github.com/Corlobin/Pecomp/wiki/Gest%C3%A3o-de-Configura%C3%A7%C3%A3o#introdu%C3%A7%C3%A3o">Objetivos</a> </li>
+            <li><a href="https://github.com/Corlobin/Pecomp/wiki/Gest%C3%A3o-de-Configura%C3%A7%C3%A3o#p%C3%BAblico-alvo">Público alvo</a> </li>
+            <li><a href="https://github.com/Corlobin/Pecomp/wiki/Gest%C3%A3o-de-Configura%C3%A7%C3%A3o#escopo">Escopo</a> </li>
+            <li><a href="https://github.com/Corlobin/Pecomp/wiki/Gest%C3%A3o-de-Configura%C3%A7%C3%A3o#defini%C3%A7%C3%B5es">Definições</a></li>
+        </ol>
+    </li>
+    <li><a href="https://github.com/Corlobin/Pecomp/wiki/Gest%C3%A3o-de-Configura%C3%A7%C3%A3o#gerenciamento">Gerenciamento</a>
+        <ol>
+            <li><a href="https://github.com/Corlobin/Pecomp/wiki/Gest%C3%A3o-de-Configura%C3%A7%C3%A3o#organiza%C3%A7%C3%A3o-responsabilidades-e-intefaces">Organização, responsabilidades e intefaces</a></li>
+        </ol>
+    </li> 
+    <li><a href="https://github.com/Corlobin/Pecomp/wiki/Gest%C3%A3o-de-Configura%C3%A7%C3%A3o#atividades-de-gco">Atividades de GCO</a>
+        <ol>
+            <li><a href="https://github.com/Corlobin/Pecomp/wiki/Gest%C3%A3o-de-Configura%C3%A7%C3%A3o#identifica%C3%A7%C3%A3o-de-configura%C3%A7%C3%A3o">Identificação de configuração</a></li>
+            <li><a href="https://github.com/Corlobin/Pecomp/wiki/Gest%C3%A3o-de-Configura%C3%A7%C3%A3o#itens-de-configura%C3%A7%C3%A3o">Itens de configuração</a>
+                <ol>
+                    <li><a href="https://github.com/Corlobin/Pecomp/wiki/Gest%C3%A3o-de-Configura%C3%A7%C3%A3o#planejamento-e-elabora%C3%A7%C3%A3o">Planejamento e elaboração</a></li>
+                    <li><a href="https://github.com/Corlobin/Pecomp/wiki/Gest%C3%A3o-de-Configura%C3%A7%C3%A3o#controle-e-acompanhamento">Controle e acompanhamento</a></li>
+                    <li><a href="https://github.com/Corlobin/Pecomp/wiki/Gest%C3%A3o-de-Configura%C3%A7%C3%A3o#comunica%C3%A7%C3%B5es-e-reuni%C3%B5es">Comunicações e reuniões</a></li>
+		    <li><a href="https://github.com/Corlobin/Pecomp/wiki/Gest%C3%A3o-de-Configura%C3%A7%C3%A3o#ambiente-de-desenvolvimento-e-produ%C3%A7%C3%A3o">Ambiente de Desenvolvimento e Produção</a></li>
+                </ol>
+            </li>
+        </ol>
+    </li> 
+    <li><a href="https://github.com/Corlobin/Pecomp/wiki/Gest%C3%A3o-de-Configura%C3%A7%C3%A3o#nomenclatura-dos-itens-de-configura%C3%A7%C3%A3o">Nomenclatura dos itens de configuração</a> 
+        <ol>
+            <li><a href="https://github.com/Corlobin/Pecomp/wiki/Gest%C3%A3o-de-Configura%C3%A7%C3%A3o#local-de-armazenamento">Local de armazenamento</a></li>
+            <li><a href="https://github.com/Corlobin/Pecomp/wiki/Gest%C3%A3o-de-Configura%C3%A7%C3%A3o#gera%C3%A7%C3%A3o-de-baseline">Geração de baseline</a></li>
+        </ol>
+    </li>
+    <li><a href="https://github.com/Corlobin/Pecomp/wiki/Gest%C3%A3o-de-Configura%C3%A7%C3%A3o#controle-de-mudan%C3%A7as">Controle de Mudanças</a>
+        <ol>
+            <li><a href="https://github.com/Corlobin/Pecomp/wiki/Gest%C3%A3o-de-Configura%C3%A7%C3%A3o#requisitos-de-mudan%C3%A7as">Requisitos de mudanças</a></li>
+            <li><a href="https://github.com/Corlobin/Pecomp/wiki/Gest%C3%A3o-de-Configura%C3%A7%C3%A3o#avalia%C3%A7%C3%A3o-de-mudan%C3%A7as">Avaliação de mudanças</a> </li>
+	    <li><a href="https://github.com/Corlobin/Pecomp/wiki/Gest%C3%A3o-de-Configura%C3%A7%C3%A3o#aprova%C3%A7%C3%A3o-de-mudan%C3%A7as">Aprovação de mudanças</a> </li>
+            <li><a href="https://github.com/Corlobin/Pecomp/wiki/Gest%C3%A3o-de-Configura%C3%A7%C3%A3o#implementa%C3%A7%C3%A3o-de-mudan%C3%A7as">Implementação de mudanças</a></li>
+        </ol>
+    </li>
+    <li><a href="https://github.com/Corlobin/Pecomp/wiki/Gest%C3%A3o-de-Configura%C3%A7%C3%A3o#administra%C3%A7%C3%A3o-de-status-de-estado">Adminstração de status de estado</a> 
+        <ol>
+            <li><a href="https://github.com/Corlobin/Pecomp/wiki/Gest%C3%A3o-de-Configura%C3%A7%C3%A3o#manuten%C3%A7%C3%A3o-do-plano-de-gco">Administração de status de estado</a></li>
+            <li><a href="https://github.com/Corlobin/Pecomp/wiki/Gest%C3%A3o-de-Configura%C3%A7%C3%A3o#manuten%C3%A7%C3%A3o-do-plano-de-gco">Manutenção de plano de GCO</a> </li>
+        </ol>
+    </li>
+    <li><a href="https://github.com/Corlobin/Pecomp/wiki/Gest%C3%A3o-de-Configura%C3%A7%C3%A3o#aprova%C3%A7%C3%A3o-formal">Aprovação formal</a> 
+    </li>
+</ol>
 
 
 ## Introdução
