@@ -14,9 +14,9 @@ Diagrama de casos de uso do sistema|imagem|Neste....
 
 As personas do projeto são basicamente aquelas pessoas que possuem mais interesse em realizar um estudo para tentar o Exame Nacional para Ingresso na Pós-Graduação em Computação (Poscomp). A plataforma também poderá ser usada por pessoas que tem o interesse em estudar para concursos na área da computação, uma vez que, todas as questões compostas são por áreas que normalmente os concursos pedem.
 
-    | Persona | Descrição
+    | Descrição | Objetivo
 :---------------:|:---------:|:----------:
-<img src="https://github.com/Corlobin/Pecomp/blob/master/Website/Imagens/Students-512.png" width="240">| Estudantes de graduação | São estudantes de curso de computação (Sistemas de Informação, Ciência da Computação, Engenharia da Computação, outros) que, ja na graduação, demonstram interesse pela área de pesquisa e desejam ingressar em um programa de mestrado para continuar sua vida acadêmica. Objetivos: passar em um programa de mestrado acadêmico ou profissional.
+<img src="https://github.com/Corlobin/Pecomp/blob/master/Website/Imagens/Students-512.png" width="240">| Hanna Tátila e Ricardo Brasil são estudantes do curso de Sistemas de Informação e estão na fase final da graduação. Eles demonstram interesse pela área de pesquisa e desejam ingressar em um programa de mestrado para continuar sua vida acadêmica. | Passar em um programa de mestrado acadêmico ou profissional.
 <img src="https://github.com/Corlobin/Pecomp/blob/master/Website/Imagens/download%201.png" width="240">| Mestrandos e mestres | Como a prova é necessaria para realizar o doutorado, esses estudantes podem utilizar a ferramenta para testar seus conhecimentos e assim, entrar em um programa de doutorado. Objetivos: avaliar o seu conhecimento para ingresso em um programa de doutorado.
 <img src="https://raw.githubusercontent.com/Corlobin/Pecomp/master/Website/Imagens/Icons8-Windows-8-Science-University.ico" width="240">| Universidades  | Universidades podem analisar o desempenho dos seus estudantes, descobrindo em quais materias eles estão indo mal ou bem e realizar ações de mitigação para melhorar o ensino. Objetivos: analisar o desempenho de alunos das universidades.
 
