@@ -16,13 +16,13 @@ As personas do projeto são basicamente aquelas pessoas que possuem mais interes
 
     | Descrição | Objetivo
 :---------------:|:---------:|:----------:
-<img src="https://github.com/Corlobin/Pecomp/blob/master/Website/Imagens/Students-512.png" width="240" align="justify">| Hanna Tátila e Ricardo Brasil são estudantes do curso de Sistemas de Informação e estão na fase final da graduação. Eles demonstram interesse pela área de pesquisa e desejam ingressar em um programa de mestrado para continuar sua vida acadêmica. | Passar em um programa de mestrado acadêmico ou profissional.
-<img src="https://github.com/Corlobin/Pecomp/blob/master/Website/Imagens/download%201.png" width="240">| Mestrandos e mestres | Como a prova é necessaria para realizar o doutorado, esses estudantes podem utilizar a ferramenta para testar seus conhecimentos e assim, entrar em um programa de doutorado. Objetivos: avaliar o seu conhecimento para ingresso em um programa de doutorado.
-<img src="https://raw.githubusercontent.com/Corlobin/Pecomp/master/Website/Imagens/Icons8-Windows-8-Science-University.ico" width="240">| Universidades  | Universidades podem analisar o desempenho dos seus estudantes, descobrindo em quais materias eles estão indo mal ou bem e realizar ações de mitigação para melhorar o ensino. Objetivos: analisar o desempenho de alunos das universidades.
+<img src="https://github.com/Corlobin/Pecomp/blob/master/Website/Imagens/Students-512.png" width="240">| Hanna Tátila e Ricardo Brasil são estudantes do curso de Sistemas de Informação e estão na fase final da graduação. Eles demonstram interesse pela área de pesquisa e desejam ingressar em um programa de mestrado para continuar sua vida acadêmica. | Passar em um programa de mestrado acadêmico ou profissional.
+<img src="https://github.com/Corlobin/Pecomp/blob/master/Website/Imagens/download%201.png" width="240">| Rafael já é mestre e deseja ampliar sua formação acadêmica com um título de doutorado. Como o Poscomp é necessário para realizar o doutorado, Rafael pode utilizar a ferramenta para testar seus conhecimentos e assim, entrar em um programa de doutorado. | Avaliar o seu conhecimento para ingresso em um programa de doutorado.
+<img src="https://raw.githubusercontent.com/Corlobin/Pecomp/master/Website/Imagens/Icons8-Windows-8-Science-University.ico" width="240">|  O Instituto Federal do Espírito Santo - Campus Serra é uma faculdade bem conceituada que está sempre em busca de aprimorar seus métodos acadêmicos. Pensando nisso, ela gostaria de ter métodos de avaliar o desempenho de seus alunos e identificar possíveis gargalos em quais matérias eles estão indo mal ou bem e realizar ações de mitigação para melhorar o ensino. | Analisar o desempenho de alunos das universidades.
 
 ### Definição da arquitetura de software
-A escolha da arquitetura de software utilizando métodos ágeis é bem difícil, uma vez que todos as pessoas técnicas foram ensinadas a pensar na arquitetura de um software antes do início do projeto, a métodologia ágil exige que toda a equipe técnica refine a arquitetura a cada iteração. Em sua maioria, as métodologias ágeis abraçam o escopo flexível, que por consequência trazem requisitos não funcionais e atributos de qualidade flexíveis no mesmo grau. 
-Outro ponto a ser pensado é que, a métodologia ágil exige que seja feita entregas parciais do software. Nem sempre se tem o tempo necessário para implementar toda a arquitetura necessária para todo o projeto logo na primeira interação. 
+A escolha da arquitetura de software utilizando métodos ágeis é bem difícil, uma vez que todos as pessoas técnicas foram ensinadas a pensar na arquitetura de um software antes do início do projeto, a metodologia ágil exige que toda a equipe técnica refine a arquitetura a cada iteração. Em sua maioria, as metodologias ágeis abraçam o escopo flexível, que por consequência trazem requisitos não funcionais e atributos de qualidade flexíveis no mesmo grau. 
+Outro ponto a ser pensado é que, a metodologia ágil exige que seja feita entregas parciais do software. Nem sempre se tem o tempo necessário para implementar toda a arquitetura necessária para todo o projeto logo na primeira interação. 
 
 Em contra partida, a arquitetura de software em um projeto ágil exige que sua arquitetura seja incrementada durante as interações do seu projeto, uma vez que o detalhamento dos requisitos não funcionais do projeto ocorre o tempo todo. 
 
@@ -33,7 +33,7 @@ Desse modo, a arquitetura escolhida para o desenvolvimento do sistema Pecomp foi
 
     | Descrição
 --------|----------
-Java | Línguagem de programação do sistema
+Java | Linguagem de programação do sistema
 GitHub| Versionador e controlador de mudanças de código
 Travis| Validador de código	
 Cucumber| Framework de teste para testes de software 	
