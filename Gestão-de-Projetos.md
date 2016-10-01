@@ -19,6 +19,6 @@
 ## Backlog de histórias de usuários
 
 ![](https://github.com/Corlobin/Pecomp/blob/master/Website/Imagens/backlog-pecomp.png)
-[Visualizar em tela cheia](https://raw.githubusercontent.com/Corlobin/Pecomp/blob/master/Website/Imagens/backlog-pecomp.png)
+[Visualizar em tela cheia](https://raw.githubusercontent.com/Corlobin/Pecomp/master/Website/Imagens/backlog-pecomp.png)
 
 ## Burndown dos sprints
