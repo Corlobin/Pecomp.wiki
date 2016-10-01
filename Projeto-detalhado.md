@@ -13,7 +13,7 @@
 
 ### Introdução
 
-Este documento apresenta tem como objetivo apresentar um _breview_ de como o projeto está estruturado, desde os diagramas desenvolvidos utilizando a línguagem UML até as descrições dos padrões escolhidos para o projeto.
+Este documento apresenta tem como objetivo apresentar um _breview_ de como o projeto está estruturado, desde os diagramas desenvolvidos utilizando a linguagem UML até as descrições dos padrões escolhidos para o projeto.
 
 
 ### Diagramas para exemplificar a solução
@@ -52,7 +52,7 @@ Travis| Validador de código
 Cucumber| Framework de teste para testes de software 	
 Postgre SQL| Banco de Dados, versão 8.4	
 NetBeansIDE | IDE de desenvolvimento	
-Facelets  | Gerênciador de templates open source
+Facelets  | Gerenciador de templates open source
 Primefaces  | UI Framework para Java EE
 
 ### Telas do sistema
