@@ -1,5 +1,5 @@
 **Projeto:** Pecomp  
-**Responsáveis:** Antonio Ricardo Alexandre Brasil e Hanna Tatila de Sousa
+**Responsáveis:** Antonio Ricardo Alexandre Brasil e Hanna Tátila de Sousa
 
 ### Sumário
 
@@ -14,7 +14,7 @@
 
 ### Introdução
 
-Este documento apresenta os requisitos de usuário do sistema Pecomp e está organizado da seguinte forma: a Seção 2 contém uma apresentação do sistema descrevendo os motivos, necessidades e benefícios do projeto; a Seção 3 apresenta as listas de requisitos de usuário; a seção 4 apresenta um diagrama para representar o domínio e a Seção 4 a matriz de rastreabilidade é apresentada.
+Este documento apresenta os requisitos de usuário do sistema Pecomp e está organizado da seguinte forma: a Seção 2 contém uma apresentação do sistema descrevendo os motivos, necessidades e benefícios do projeto. A Seção 3 apresenta a lista de requisitos de usuário. A seção 4 apresenta a lista de requisitos não funcionais do sistema. Na Seção 5, são apresentadas as regras de negócio identificadas. A Seção 6 traz um diagrama para representar o domínio. A Seção 4 aponta a matriz de rastreabilidade utilizada para rastrear as mudanças nos requisitos.
 
 ### Apresentação
 
@@ -42,7 +42,7 @@ RF06|O sistema deve oferecer acesso a visualização de vídeos on-line.|Alta|RF
 RF07|O sistema deve informar datas importantes relacionadas ao Poscomp.|Alta|RF02
 RF08|O sistema deve disponibilizar simulados categorizados por disciplina.|Alta|RF02
 RF09|O sistema deve disponibilizar simulados categorizados por ano.|Média|RF02
-RF10|O sistema deve permitir a inserção de comentários relacionados às questões dos simulados.|Média|RF02
+RF10|O sistema deve permitir a inserção de comentários relacionados às questões dos simulados.|Média|RF02, RF08, RF09
 RF11|O sistema deve permitir a avaliação dos comentários das questões|Média|RF02, RF10
 RF12|O sistema deve permitir o filtro dos comentários com melhor avaliação.|Média|RF02, RF11
 RF13|O sistema deve avaliar o desempenho do usuário nos simulados.|Alta|RF02, RF07, RF08
@@ -64,12 +64,12 @@ RNF02|A persistência das informações deve ser implementada, em um primeiro mo
 RNF03|O sistema deve ser desenvolvido em Java. |Alta|-
 RNF04|O software deve ter controle de versão no github|Alta|-
 RNF05|Todos os dados de entrada devem ser validados pelo sistema|Alta|-
-RNF06|O jogo deve ser de fácil manutenção|Alta|-
+RNF06|O sistema deve ser de fácil manutenção|Alta|-
 RNF07|O sistema poderá sofrer mudanças de banco de dados|Média|-
 
 ## Regras de negócio
 
-Uma empresa pode funcionar sem software, mas, nenhuma empresa sobrevive sem suas regras de negócio. As regras de negócio são as regras que redigem a empresa. Na pecomp não é diferente.
+Uma empresa pode funcionar sem software, mas, nenhuma empresa sobrevive sem suas regras de negócio. As regras de negócio são as regras que redigem a empresa. Na Pecomp não é diferente.
 
 
 Identificador | Descrição  
