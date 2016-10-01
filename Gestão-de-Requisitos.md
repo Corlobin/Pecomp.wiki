@@ -9,7 +9,7 @@
 4. [Requisitos não funcionais](https://github.com/Corlobin/Pecomp/wiki/Gest%C3%A3o-de-Requisitos#requisitos-n%C3%A3o-funcionais)
 5. [Regras de negócio](https://github.com/Corlobin/Pecomp/wiki/Gest%C3%A3o-de-Requisitos#regras-de-neg%C3%B3cio)
 6. [Diagrama para exemplificar o domínio](https://github.com/Corlobin/Pecomp/wiki/Gest%C3%A3o-de-Requisitos#diagrama-para-exemplificar-o-dom%C3%ADnio)
-7. [Matriz de rastreabilidade](https://github.com/Corlobin/Pecomp/wiki/Gest%C3%A3o-de-Requisitos#matriz-de-rastreabilidade)
+7. [Matriz de rastreabilidade de requisitos](https://github.com/Corlobin/Pecomp/wiki/Gest%C3%A3o-de-Requisitos#matriz-de-rastreabilidade)
 
 
 ### Introdução
@@ -85,6 +85,8 @@ O diagrama escolhido para exemplificar o domínio foi o Diagrama de Casos de Uso
 
 ![Caso de Uso - Pecomp](https://github.com/Corlobin/Pecomp/blob/master/Website/Imagens/CasoDeUso.png)  
 
-## Matriz de rastreabilidade
+## Matriz de rastreabilidade de requisitos
+
+Para exibir os relacionamentos entre os requisitos levantados, armazenamos os elos de rastreabilidade em uma matriz, criando uma matriz de dependência entre os requisitos. Essa matriz representa o mapeamento entre alvo e fonte, onde os requisitos alocados nas linhas da matriz representam os alvos e os requisitos das colunas representam as fontes. Assim, quando um elemento alvo depende de um elemento fonte, a célula da matriz que mapeia os dois é preenchida com um 'x'. Como exemplo, temos na nossa matriz que RF02 depende de RF01.
 
 ![](https://github.com/Corlobin/Pecomp/blob/master/Website/Imagens/MatrizRastreabilidade.png)
