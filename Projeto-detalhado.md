@@ -1,5 +1,5 @@
 **Projeto:** Pecomp  
-**Responsáveis:** Antonio Ricardo Alexandre Brasil e Hanna Tatila de Sousa
+**Responsáveis:** Antonio Ricardo Alexandre Brasil e Hanna Tátila de Sousa
 
 ### Sumário
 
