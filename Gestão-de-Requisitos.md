@@ -45,7 +45,7 @@ RF09|O sistema deve disponibilizar simulados categorizados por ano.|Média|RF02
 RF10|O sistema deve permitir a inserção de comentários relacionados às questões dos simulados.|Média|RF02, RF08, RF09
 RF11|O sistema deve permitir a avaliação dos comentários das questões|Média|RF02, RF10
 RF12|O sistema deve permitir o filtro dos comentários com melhor avaliação.|Média|RF02, RF11
-RF13|O sistema deve avaliar o desempenho do usuário nos simulados.|Alta|RF02, RF07, RF08
+RF13|O sistema deve avaliar o desempenho do usuário nos simulados.|Alta|RF02, RF08, RF09
 RF14|O sistema deve gerar um ranking com o desempenho de todos os  usuários do sistema.|Alta|RF02, RF13
 RF15|O sistema deve gerar um ranking com o desempenho dos usuários agrupados por Instituição.|Média|RF02, RF13
 RF16|O sistema deve permitir que os usuários visualizem  o perfil de outros usuários.|Baixa|RF02, RF01
