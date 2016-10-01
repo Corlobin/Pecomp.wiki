@@ -87,4 +87,4 @@ O diagrama escolhido para exemplificar o domínio foi o Diagrama de Casos de Uso
 
 ## Matriz de rastreabilidade
 
-....
+![](https://github.com/Corlobin/Pecomp/blob/master/Website/Imagens/MatrizRastreabilidade.png)
