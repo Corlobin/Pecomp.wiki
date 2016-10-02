@@ -16,7 +16,14 @@
 
 ## Cronograma macro de sprints
 
-O cronograma macro de sprints pode ser visualizado melhor [aqui](https://docs.google.com/spreadsheets/d/1KqYU6WGLMDKizw5dluuPXcAvNyX-uI2C53fEXFf_dzQ/pubhtml)
+O Sprint backlog é uma _user story _ destrinchada em pequenas funcionalidades que devem ser codificadas. No pecomp, os sprints foram dividos em 2 semanas, com excedente de no máximo 5 dias para realização do sprint. 
+
+Sprint | História | Inicio | Fim | Estimativa | Realizado
+:-------:|:----------:|:--------:|:-----:|:------------:|:----------:
+1|História 01 à 09| 04/10/2016 | 17/10/2016 | 195 | 0
+2|História 10 à 18| 18/10/2016 | 08/11/2016 | 68 | 0
+
+O cronograma macro de sprints pode ser visualizado melhor [**aqui**](https://docs.google.com/spreadsheets/d/1KqYU6WGLMDKizw5dluuPXcAvNyX-uI2C53fEXFf_dzQ/pubhtml)
 
 ## Backlog de histórias de usuários
 
