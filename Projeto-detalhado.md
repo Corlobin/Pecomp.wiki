@@ -35,13 +35,11 @@ As personas do projeto são basicamente aquelas pessoas que possuem mais interes
 <img src="https://raw.githubusercontent.com/Corlobin/Pecomp/master/Website/Imagens/Icons8-Windows-8-Science-University.ico" width="240">|  O Instituto Federal do Espírito Santo - Campus Serra é uma faculdade bem conceituada que está sempre em busca de aprimorar seus métodos acadêmicos. Pensando nisso, ela gostaria de ter métodos de avaliar o desempenho de seus alunos e identificar em quais matérias eles estão indo mal ou bem e realizar ações de mitigação para melhorar o ensino. | Analisar o desempenho de alunos das universidades.
 
 ### Definição da arquitetura de software
-A escolha da arquitetura de software utilizando métodos ágeis é bem difícil, uma vez que todos as pessoas técnicas foram ensinadas a pensar na arquitetura de um software antes do início do projeto, a metodologia ágil exige que toda a equipe técnica refine a arquitetura a cada iteração. Em sua maioria, as metodologias ágeis abraçam o escopo flexível, que por consequência trazem requisitos não funcionais e atributos de qualidade flexíveis no mesmo grau. 
-Outro ponto a ser pensado é que, a metodologia ágil exige que seja feita entregas parciais do software. Nem sempre se tem o tempo necessário para implementar toda a arquitetura necessária para todo o projeto logo na primeira interação. 
+A arquitetura escolhida foi a MVC. 
 
-Em contra partida, a arquitetura de software em um projeto ágil exige que sua arquitetura seja incrementada durante as interações do seu projeto, uma vez que o detalhamento dos requisitos não funcionais do projeto ocorre o tempo todo. 
+![](http://www.edsongoncalves.com.br/wp-content/uploads/2010/02/Figura-51.jpg)
 
-Desse modo, a arquitetura escolhida para o desenvolvimento do sistema Pecomp foi a [arquitetura evolucionaria](http://imasters.com.br/artigo/18469/arquitetura-da-informacao/arquitetura-evolucionaria-e-design-emergente-consideracoes-e-tecnicas-para-arquitetura-agil?trace=1519021197&source=single). 
-  
+
 
 ### Descrição da tecnologia utilizada
 
