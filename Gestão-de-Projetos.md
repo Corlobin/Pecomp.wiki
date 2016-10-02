@@ -16,7 +16,7 @@
 
 ## Cronograma macro de sprints
 
-O Sprint backlog é uma _user story _ destrinchada em pequenas funcionalidades que devem ser codificadas. No pecomp, os sprints foram dividos em 2 semanas, com excedente de no máximo 5 dias para realização do sprint. 
+O Sprint backlog é feito a partir de _users storys_  destrinchadas em pequenas funcionalidades que devem ser codificadas. No pecomp, os sprints foram dividos em 2 semanas, com excedente de no máximo 5 dias para realização do sprint. 
 
 Sprint | História | Inicio | Fim | Estimativa | Realizado
 :-------:|:----------:|:--------:|:-----:|:------------:|:----------:
