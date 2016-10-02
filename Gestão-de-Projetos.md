@@ -16,6 +16,8 @@
 
 ## Cronograma macro de sprints
 
+O cronograma macro de sprints pode ser visualizado melhor [aqui](https://docs.google.com/spreadsheets/d/1KqYU6WGLMDKizw5dluuPXcAvNyX-uI2C53fEXFf_dzQ/pubhtml)
+
 ## Backlog de histórias de usuários
 
 ![](https://github.com/Corlobin/Pecomp/blob/master/Website/Imagens/backlog-pecomp.png)
