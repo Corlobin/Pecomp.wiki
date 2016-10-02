@@ -16,7 +16,7 @@
 Este documento tem como objetivo apresentar um _breview_ de como o projeto está estruturado, desde os diagramas desenvolvidos utilizando a linguagem UML até as descrições dos padrões escolhidos para o projeto.
 
 
-### Diagramas para exemplificar a solução
+### Diagrama para exemplificar a solução
 
 Tipo do diagrama|Diagrama|Descrição
 |---------------|--------|---------
