@@ -1,5 +1,5 @@
 [1. Início](https://github.com/Corlobin/Pecomp/wiki)   
 [2. Projeto detalhado](https://github.com/Corlobin/Pecomp/wiki/Projeto-detalhado)   
-[3. Gestão de Requisitos](https://github.com/Corlobin/Pecomp/wiki/Gest%C3%A3o-de-Requisitos)   
-[4. Gestão de Projetos](https://github.com/Corlobin/Pecomp/wiki/Gest%C3%A3o-de-Projetos)   
-[5. Gestão de Configuração](https://github.com/Corlobin/Pecomp/wiki/Gest%C3%A3o-de-Configura%C3%A7%C3%A3o)   
+[3. Gestão de requisitos](https://github.com/Corlobin/Pecomp/wiki/Gest%C3%A3o-de-Requisitos)   
+[4. Gestão de projetos](https://github.com/Corlobin/Pecomp/wiki/Gest%C3%A3o-de-Projetos)   
+[5. Gestão de configuração](https://github.com/Corlobin/Pecomp/wiki/Gest%C3%A3o-de-Configura%C3%A7%C3%A3o)   
