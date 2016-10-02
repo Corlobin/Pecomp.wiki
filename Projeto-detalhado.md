@@ -20,7 +20,8 @@ Este documento tem como objetivo apresentar um _breview_ de como o projeto está
 
 Tipo do diagrama|Diagrama|Descrição
 |---------------|--------|---------
-Diagrama de casos de uso do sistema|imagem|Neste....
+Diagrama de casos de uso do sistema|https://github.com/Corlobin/Pecomp/blob/master/Website/Imagens/CasoDeUso.png|Neste diagrama podemos visualizar as funções de um usuário no sistema
+
 
 
 ### Personas
