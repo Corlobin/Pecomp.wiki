@@ -1,4 +1,4 @@
-A Gestão da Qualidade de um software visa garantir a qualidade do software através da definição e normatização de processos de desenvolvimento. O principal objetivo é garantir um produto final que satisfaça as expectativas do cliente, dentro daquilo que foi acordado normalmente. Uma outra definição para a Garantia de Qualidade, é "assegurar que os produtos de trabalho e a execução dos processos estejam em conformidade com os planos, procedimentos e padrões estabelecidos". [MPS.BR, Guia Geral].
+A Gestão da Qualidade de um software visa garantir a qualidade do software através da definição e normatização de processos de desenvolvimento. O principal objetivo é garantir um produto final que satisfaça as expectativas do cliente, dentro daquilo que foi acordado normalmente. Uma outra definição para a Garantia de Qualidade, é "assegurar que os produtos de trabalho e a execução dos processos estejam em conformidade com os planos, procedimentos e padrões estabelecidos". [MPS.BR, Guia Geral]. Desse modo, estamos usando a MPSBR para garantir a qualidade do projeto.
 
 
 Os resultados da Gestão da Qualidade, segundo a norma **MPS.br** são:
@@ -9,7 +9,7 @@ Os resultados da Gestão da Qualidade, segundo a norma **MPS.br** são:
 4. "GQA 4. Ações corretivas para as não-conformidades são estabelecidas e acompanhadas até as suas efetivas conclusões. Quando necessário, o escalamento das ações corretivas para níveis superiores é realizado, de forma a garantir sua solução"
 
 
-Desse modo, para garantir a GQ da Pecomp, foi criado um checklist contendo as necessidades do software.
+Desse modo, para garantir a GQ da Pecomp, foi criado um checklist contendo as necessidades da qualidade.
 
 
 ## Checklist da qualidade
