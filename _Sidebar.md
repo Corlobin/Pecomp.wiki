@@ -3,4 +3,4 @@
 [3. Gestão de requisitos](https://github.com/Corlobin/Pecomp/wiki/Gest%C3%A3o-de-Requisitos)   
 [4. Gestão de projetos](https://github.com/Corlobin/Pecomp/wiki/Gest%C3%A3o-de-Projetos)   
 [5. Gestão de configuração](https://github.com/Corlobin/Pecomp/wiki/Gest%C3%A3o-de-Configura%C3%A7%C3%A3o)   
-[6. Gestão de qualidade](https://github.com/Corlobin/Pecomp/wiki/Gest%C%A3o-de-Qualidade)
+[6. Gestão de qualidade](https://github.com/Corlobin/Pecomp/wiki/Gest%C3%A3o-da-Qualidade)
