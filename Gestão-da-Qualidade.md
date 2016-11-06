@@ -1,5 +1,4 @@
-A Gestão da Qualidade de um software visa garantir a qualidade do software através da definição e normatização de processos de desenvolvimento. O principal objetivo é garantir um produto final que satisfaça as expectativas do cliente, dentro daquilo que foi acordado normalmente. Uma outra definição para a Garantia de Qualidade, é "assegurar que os produtos de trabalho e a execução dos processos estejam em conformidade com os planos, procedimentos e padrões estabelecidos". [MPS.BR, Guia Geral]. Desse modo, estamos usando a MPSBR para garantir a qualidade do projeto.
-
+A Gestão da Qualidade de um software visa garantir a qualidade do software através da definição e normatização de processos de desenvolvimento. O principal objetivo é garantir um produto final que satisfaça as expectativas do cliente, dentro daquilo que foi acordado normalmente. Uma outra definição para a Garantia de Qualidade, é "assegurar que os produtos de trabalho e a execução dos processos estejam em conformidade com os planos, procedimentos e padrões estabelecidos". [MPS.BR, Guia Geral]. Desse modo, estamos usando a MPS.br para garantir a qualidade do projeto.
 
 Os resultados da Gestão da Qualidade, segundo a norma **MPS.br** são:
 
@@ -8,8 +7,26 @@ Os resultados da Gestão da Qualidade, segundo a norma **MPS.br** são:
 3. "GQA 3.  Os problemas e as não-conformidades são identificados, registrados e comunicados"
 4. "GQA 4. Ações corretivas para as não-conformidades são estabelecidas e acompanhadas até as suas efetivas conclusões. Quando necessário, o escalamento das ações corretivas para níveis superiores é realizado, de forma a garantir sua solução"
 
+# Ferramentas de Qualidade & Versionamento
 
-Desse modo, para garantir a GQ da Pecomp, foi criado um checklist contendo as necessidades da qualidade.
+Uma das ferramentas utilizadas para garantir a qualidade do software foi o uso do [Travis](travis-ci.org/Corlobin/Pecomp). O Travis é um validador de código que, a cada mudança feita e enviada para o branch master, ele é automaticamente chamado. A partir daí, o Travis roda todos os casos de testes feito em **BDD** e realiza a validação das mudanças.
+
+Outra ferramenta para a gerência de qualidade do software é o **SONAR**. O Sonar é responsável por garantir que o código não terá vulnerabilidades e que, toda a alteração feita, irá impactar positivamente no cliente. Um exemplo disso é a UX. 
+
+O Github é usado para o controle de versionamento do projeto, controlando todas as mudanças envolvidas.
+
+# Desenvolvimento com BDD e Cucumber
+
+
+O BDD, Desenvolvimento Guiado por Comportamento, é uma técnica de desenvolvimento Ágil que faz com que os desenvolvedores colaborem com os stackholders do projeto. Ele é uma forma de representação dos testes do sistema de alto nível, que, qualquer pessoa, ao ver um teste desenvolvido em BDD, consiga identificar o que o teste faz e quais os resultados esperados.
+
+Todo código BDD pode ser visualizado [aqui](https://github.com/Corlobin/Pecomp/tree/master/Pecomp/src/test/resources)
+
+# Documentos de Qualidade
+
+Para garantir uma qualidade melhor na documentação do projeto foram criados os documentos Projeto Detalhado, Gerência de Configuração e Gestão de Projetos. Estes são responsaveis por realizar o controle de mudanças, listar o objetivo do projeto e o seu detalhamento.
+
+## 
 
 
 ## Checklist da qualidade
