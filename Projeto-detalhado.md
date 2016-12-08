@@ -190,6 +190,12 @@ Nesta página o administrador pode cadastrar as apostilas com suas respectivas i
 <img src="https://github.com/Corlobin/Pecomp/blob/master/Imagens_wiki/add_apostila.png?raw=true" width="540">    
 [Visualizar em tela cheia](https://github.com/Corlobin/Pecomp/blob/master/Imagens_wiki/add_apostila.png?raw=true)
 
+#### Adicionar vídeos
+Nesta página o administrador pode cadastrar os vídeos com suas respectivas informações que serão listadas para os usuários na página de vídeos.
+
+<img src="https://github.com/Corlobin/Pecomp/blob/master/Imagens_wiki/add_videos.png?raw=true" width="540">    
+[Visualizar em tela cheia](https://github.com/Corlobin/Pecomp/blob/master/Imagens_wiki/add_videos.png?raw=true)
+
 #### Adicionar datas
 Nesta página o administrador pode cadastrar a data de inscrição do Poscomp e a data de aplicação da prova. Ao cadastrar, o calendário de aviso de datas da página de notícias é atualizado.
 
