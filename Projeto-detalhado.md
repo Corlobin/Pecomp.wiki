@@ -58,16 +58,16 @@ Primefaces  | UI Framework para Java EE
 
 #### Página de login
 Página de login onde os usuários inserem seus dados e acessam o sistema. Caso não tenha cadastro no sistema, o usuário pode selecionar a opção “Cadastrar” e ter acesso à página de cadastro.
-
-![](https://github.com/Corlobin/Pecomp/blob/master/Imagens_wiki/login.png?raw=true)     
+  
+<img src="https://github.com/Corlobin/Pecomp/blob/master/Imagens_wiki/login.png" width="540">      
 [Visualizar em tela cheia](https://github.com/Corlobin/Pecomp/blob/master/Imagens_wiki/login.png?raw=true)
 
 
 #### Página de cadastro
 O usuário insere seus dados, caso os dados sejam válidos, é feito um cadastro no sistema e o usuário recebe uma mensagem de retorno informando se o cadastro foi realizado ou não.
 
-<img src="https://raw.githubusercontent.com/Corlobin/Pecomp/gh-pages/Imagens_Wiki/cadastro.png" width="540">    
-[Visualizar em tela cheia](https://raw.githubusercontent.com/Corlobin/Pecomp/gh-pages/Imagens_Wiki/cadastro.png)
+<img src="https://github.com/Corlobin/Pecomp/blob/master/Imagens_wiki/cadastro.png" width="540">    
+[Visualizar em tela cheia](https://github.com/Corlobin/Pecomp/blob/master/Imagens_wiki/cadastro.png)
 
 #### Página de notícias
 Essa página possui notícias referentes à área de computação. Ela possui um ícone de calendário no canto inferior direito. Quando o mouse passa por cima do ícone, são apresentadas informações sobre datas importantes relacionadas ao Poscomp.
