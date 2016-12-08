@@ -13,7 +13,8 @@ Uma das ferramentas utilizadas para garantir a qualidade do software foi o uso d
 
 Outra ferramenta para a gerência de qualidade do software é o **SONAR**. O Sonar é responsável por garantir que o código não terá vulnerabilidades e que, toda a alteração feita, irá impactar positivamente no cliente. Um exemplo disso é a UX. 
 
-(https://sonarqube.com/component_issues?id=br.ifes.pecomp%3APecomp#resolved=false|types=CODE_SMELL)
+A avaliação do Sonar do projeto Pecomp pode ser visto aqui:
+https://sonarqube.com/component_issues?id=br.ifes.pecomp%3APecomp#resolved=false|types=CODE_SMELL
 
 O Github é usado para o controle de versionamento do projeto, controlando todas as mudanças envolvidas.
 
