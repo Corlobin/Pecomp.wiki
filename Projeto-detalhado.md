@@ -20,7 +20,7 @@ Este documento tem como objetivo apresentar um _breview_ de como o projeto está
 
 Tipo do diagrama|Diagrama|Descrição
 |---------------|--------|---------
-Diagrama de casos de uso do sistema|![](https://github.com/Corlobin/Pecomp/blob/master/Website/Imagens/CasoDeUso.png)|Neste diagrama podemos visualizar as funções de um usuário no sistema
+Diagrama de casos de uso do sistema|![](https://github.com/Corlobin/Pecomp/blob/master/Imagens_wiki/CasoDeUso-c621a97.png?raw=true)|Neste diagrama podemos visualizar as funções de um usuário no sistema
 
 
 
@@ -30,9 +30,9 @@ As personas do projeto são basicamente aquelas pessoas que possuem mais interes
 
     | Descrição | Objetivo
 :---------------:|:---------:|:----------:
-<img src="https://github.com/Corlobin/Pecomp/blob/master/Website/Imagens/Students-512.png" width="240">| Hanna Tátila e Ricardo Brasil são estudantes do curso de Sistemas de Informação e estão na fase final da graduação. Eles demonstram interesse pela área de pesquisa e desejam ingressar em um programa de mestrado para continuar sua vida acadêmica. | Passar em um programa de mestrado acadêmico ou profissional.
-<img src="https://github.com/Corlobin/Pecomp/blob/master/Website/Imagens/download%201.png" width="240">| Rafael já é mestre e deseja ampliar sua formação acadêmica com um título de doutorado. Como o Poscomp é necessário para realizar o doutorado, Rafael pode utilizar a ferramenta para testar seus conhecimentos e assim, entrar em um programa de doutorado. | Avaliar o seu conhecimento para ingresso em um programa de doutorado.
-<img src="https://raw.githubusercontent.com/Corlobin/Pecomp/master/Website/Imagens/Icons8-Windows-8-Science-University.ico" width="240">|  O Instituto Federal do Espírito Santo - Campus Serra é uma faculdade bem conceituada que está sempre em busca de aprimorar seus métodos acadêmicos. Pensando nisso, ela gostaria de ter métodos de avaliar o desempenho de seus alunos e identificar em quais matérias eles estão indo mal ou bem e realizar ações de mitigação para melhorar o ensino. | Analisar o desempenho de alunos das universidades.
+<img src="https://github.com/Corlobin/Pecomp/blob/master/Imagens_wiki/graduandos.png" width="240">| Hanna Tátila e Ricardo Brasil são estudantes do curso de Sistemas de Informação e estão na fase final da graduação. Eles demonstram interesse pela área de pesquisa e desejam ingressar em um programa de mestrado para continuar sua vida acadêmica. | Passar em um programa de mestrado acadêmico ou profissional.
+<img src="https://github.com/Corlobin/Pecomp/blob/master/Imagens_wiki/mestrando.png" width="240">| Rafael já é mestre e deseja ampliar sua formação acadêmica com um título de doutorado. Como o Poscomp é necessário para realizar o doutorado, Rafael pode utilizar a ferramenta para testar seus conhecimentos e assim, entrar em um programa de doutorado. | Avaliar o seu conhecimento para ingresso em um programa de doutorado.
+<img src="https://github.com/Corlobin/Pecomp/blob/master/Imagens_wiki/instituicao.png" width="240">|  O Instituto Federal do Espírito Santo - Campus Serra é uma faculdade bem conceituada que está sempre em busca de aprimorar seus métodos acadêmicos. Pensando nisso, ela gostaria de ter métodos de avaliar o desempenho de seus alunos e identificar em quais matérias eles estão indo mal ou bem e realizar ações de mitigação para melhorar o ensino. | Analisar o desempenho de alunos das universidades.
 
 ### Definição da arquitetura de software
 A arquitetura escolhida foi a MVC. 
@@ -50,7 +50,7 @@ GitHub| Versionador e controlador de mudanças de código
 Travis| Validador de código	
 Cucumber| Framework de teste para testes de software 	
 Postgre SQL| Banco de Dados, versão 8.4	
-NetBeansIDE | IDE de desenvolvimento	
+Eclipse Neon | IDE de desenvolvimento	
 Facelets  | Gerenciador de templates open source
 Primefaces  | UI Framework para Java EE
 
