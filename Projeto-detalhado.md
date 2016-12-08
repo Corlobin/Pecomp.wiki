@@ -67,19 +67,19 @@ Página de login onde os usuários inserem seus dados e acessam o sistema. Caso 
 O usuário insere seus dados, caso os dados sejam válidos, é feito um cadastro no sistema e o usuário recebe uma mensagem de retorno informando se o cadastro foi realizado ou não.
 
 <img src="https://github.com/Corlobin/Pecomp/blob/master/Imagens_wiki/cadastro.png" width="540">    
-[Visualizar em tela cheia](https://github.com/Corlobin/Pecomp/blob/master/Imagens_wiki/cadastro.png)
+[Visualizar em tela cheia](https://github.com/Corlobin/Pecomp/blob/master/Imagens_wiki/cadastro.png?raw=true)
 
 #### Página de notícias
 Essa página possui notícias referentes à área de computação. Ela possui um ícone de calendário no canto inferior direito. Quando o mouse passa por cima do ícone, são apresentadas informações sobre datas importantes relacionadas ao Poscomp.
 
-<img src="https://raw.githubusercontent.com/Corlobin/Pecomp/gh-pages/Imagens_Wiki/inicio.png" width="540">    
-[Visualizar em tela cheia](https://raw.githubusercontent.com/Corlobin/Pecomp/gh-pages/Imagens_Wiki/inicio.png)
+<img src="https://github.com/Corlobin/Pecomp/blob/master/Imagens_wiki/noticias.png?raw=true" width="540">    
+[Visualizar em tela cheia](https://github.com/Corlobin/Pecomp/blob/master/Imagens_wiki/noticias.png?raw=true)
 
 #### Página de escolha de disciplina
 Nesta página, o usuário deve escolher a disciplina desejada que formará as questões do simulado. 
 
-<img src="https://raw.githubusercontent.com/Corlobin/Pecomp/gh-pages/Imagens_Wiki/escolha_disciplina.png" width="540">   
-[Visualizar em tela cheia](https://raw.githubusercontent.com/Corlobin/Pecomp/gh-pages/Imagens_Wiki/escolha_disciplina.png)
+<img src="https://github.com/Corlobin/Pecomp/blob/master/Imagens_wiki/simu_adisciplina_ini.png?raw=true" width="540">   
+[Visualizar em tela cheia](https://github.com/Corlobin/Pecomp/blob/master/Imagens_wiki/simu_adisciplina_ini.png?raw=true)
 
 
 #### Página do simulado agrupado por disciplina
