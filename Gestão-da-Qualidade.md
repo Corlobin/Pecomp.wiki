@@ -13,6 +13,8 @@ Uma das ferramentas utilizadas para garantir a qualidade do software foi o uso d
 
 Outra ferramenta para a gerência de qualidade do software é o **SONAR**. O Sonar é responsável por garantir que o código não terá vulnerabilidades e que, toda a alteração feita, irá impactar positivamente no cliente. Um exemplo disso é a UX. 
 
+(https://sonarqube.com/component_issues?id=br.ifes.pecomp%3APecomp#resolved=false|types=CODE_SMELL)
+
 O Github é usado para o controle de versionamento do projeto, controlando todas as mudanças envolvidas.
 
 # Desenvolvimento com BDD e Cucumber
@@ -24,7 +26,7 @@ Todo código BDD pode ser visualizado [aqui](https://github.com/Corlobin/Pecomp/
 
 # Documentos de Qualidade
 
-Para garantir uma qualidade melhor na documentação do projeto foram criados os documentos Projeto Detalhado, Gerência de Configuração e Gestão de Projetos. Estes são responsaveis por realizar o controle de mudanças, listar o objetivo do projeto e o seu detalhamento.
+Para garantir uma qualidade melhor na documentação do projeto foram criados os documentos Projeto Detalhado, Gerência de Configuração e Gestão de Projetos. Estes são responsáveis por realizar o controle de mudanças, listar o objetivo do projeto e o seu detalhamento.
 
 ## 
 
@@ -38,9 +40,9 @@ O projeto tem um documento de qualidade?|X||||
 O plano de qualidade foi revisto?|X||||
 Todos os stakeholders tem acesso ao plano de qualidade?|X||||
 O plano de qualidade está consistente com o restante dos documentos do projeto?|X||||
-Todas as métricas estão aceitaveis pelo cliente?|X||||
+Todas as métricas estão aceitáveis pelo cliente?|X||||
 Todas as métricas estão claras?|X||||
-O gerente do projeto estabeleceu um repositorio para todos os documentos?|X||||
+O gerente do projeto estabeleceu um repositório para todos os documentos?|X||||
 
 
 
