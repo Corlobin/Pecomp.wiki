@@ -83,7 +83,7 @@ RN03|Todas os livros e apostilas contidas na plataforma devem ser de livre acess
 
 O diagrama escolhido para exemplificar o domínio foi o Diagrama de Casos de Uso do sistema. 
 
-![Caso de Uso - Pecomp](https://github.com/Corlobin/Pecomp/blob/master/Website/Imagens/CasoDeUso.png)  
+![](https://github.com/Corlobin/Pecomp/blob/master/Imagens_wiki/CasoDeUso-c621a97.png?raw=true) 
 
 ## Matriz de rastreabilidade de requisitos
 
