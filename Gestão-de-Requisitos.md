@@ -89,4 +89,4 @@ O diagrama escolhido para exemplificar o domínio foi o Diagrama de Casos de Uso
 
 Para exibir os relacionamentos entre os requisitos levantados, armazenamos os elos de rastreabilidade em uma matriz, criando uma matriz de dependência entre os requisitos. Essa matriz representa o mapeamento entre alvo e fonte, onde os requisitos alocados nas linhas da matriz representam os alvos e os requisitos das colunas representam as fontes. Assim, quando um elemento alvo depende de um elemento fonte, a célula da matriz que mapeia os dois é preenchida com um 'x'. Como exemplo, temos na nossa matriz que RF02 depende de RF01.
 
-![](https://github.com/Corlobin/Pecomp/blob/master/Website/Imagens/MatrizRastreabilidade.png)
+![](https://github.com/Corlobin/Pecomp/blob/master/Imagens_wiki/MatrizRatreabilidade.png?raw=true)
