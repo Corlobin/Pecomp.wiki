@@ -59,8 +59,8 @@ Primefaces  | UI Framework para Java EE
 #### Página de login
 Página de login onde os usuários inserem seus dados e acessam o sistema. Caso não tenha cadastro no sistema, o usuário pode selecionar a opção “Cadastrar” e ter acesso à página de cadastro.
 
-<img src="https://raw.githubusercontent.com/Corlobin/Pecomp/gh-pages/Imagens_Wiki/login.png" width="540"  >     
-[Visualizar em tela cheia](https://raw.githubusercontent.com/Corlobin/Pecomp/gh-pages/Imagens_Wiki/login.png)
+![](https://github.com/Corlobin/Pecomp/blob/master/Imagens_wiki/login.png?raw=true)     
+[Visualizar em tela cheia](https://github.com/Corlobin/Pecomp/blob/master/Imagens_wiki/login.png?raw=true)
 
 
 #### Página de cadastro
