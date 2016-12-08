@@ -57,55 +57,60 @@ Primefaces  | UI Framework para Java EE
 ### Telas do sistema
 
 #### Página de login
-Página de login onde os usuários inserem seus dados e acessam o sistema. Caso não tenha cadastro no sistema, o usuário pode selecionar a opção “Registrar” e ter acesso à página de cadastro.
+Página de login onde os usuários inserem seus dados e acessam o sistema. Caso não tenha cadastro no sistema, o usuário pode selecionar a opção “Cadastrar” e ter acesso à página de cadastro.
 
 <img src="https://raw.githubusercontent.com/Corlobin/Pecomp/gh-pages/Imagens_Wiki/login.png" width="540"  >     
 [Visualizar em tela cheia](https://raw.githubusercontent.com/Corlobin/Pecomp/gh-pages/Imagens_Wiki/login.png)
 
 
 #### Página de cadastro
-O usuário insere seus dados, caso os dados sejam válidos, é feito um cadastro no sistema e o usuário é redirecionado 
-para a página de login para acessar o sistema com seu novo cadastro.
+O usuário insere seus dados, caso os dados sejam válidos, é feito um cadastro no sistema e o usuário recebe uma mensagem de retorno informando se o cadastro foi realizado ou não.
 
 <img src="https://raw.githubusercontent.com/Corlobin/Pecomp/gh-pages/Imagens_Wiki/cadastro.png" width="540">    
 [Visualizar em tela cheia](https://raw.githubusercontent.com/Corlobin/Pecomp/gh-pages/Imagens_Wiki/cadastro.png)
 
-#### Página inicial
-Essa página possui notícias referentes à área de computação. É possível filtrar o conteúdo utilizando o campo “Pesquisar”. Além disso, todas as páginas possuem um ícone de calendário no canto inferior direito. Quando o mouse passa por cima do ícone, são apresentadas informações sobre datas importantes relacionadas ao Poscomp.
+#### Página de notícias
+Essa página possui notícias referentes à área de computação. Ela possui um ícone de calendário no canto inferior direito. Quando o mouse passa por cima do ícone, são apresentadas informações sobre datas importantes relacionadas ao Poscomp.
 
 <img src="https://raw.githubusercontent.com/Corlobin/Pecomp/gh-pages/Imagens_Wiki/inicio.png" width="540">    
 [Visualizar em tela cheia](https://raw.githubusercontent.com/Corlobin/Pecomp/gh-pages/Imagens_Wiki/inicio.png)
 
 #### Página de escolha de disciplina
-Nessa página, o usuário deve escolher a disciplina desejada que formará as questões do simulado. 
+Nesta página, o usuário deve escolher a disciplina desejada que formará as questões do simulado. 
 
 <img src="https://raw.githubusercontent.com/Corlobin/Pecomp/gh-pages/Imagens_Wiki/escolha_disciplina.png" width="540">   
 [Visualizar em tela cheia](https://raw.githubusercontent.com/Corlobin/Pecomp/gh-pages/Imagens_Wiki/escolha_disciplina.png)
 
 
 #### Página do simulado agrupado por disciplina
-Nessa página, serão apresentadas questões aplicadas no POSCOMP relacionadas à disciplina escolhida pelo usuário. O usuário tem ainda a opção de comentar as questões, assim como visualizar comentários feitos por outros usuários, além de avaliar esses comentários.
+Nesta página, serão apresentadas questões aplicadas no POSCOMP relacionadas à disciplina escolhida pelo usuário.
 
 <img src="https://raw.githubusercontent.com/Corlobin/Pecomp/gh-pages/Imagens_Wiki/disciplina.png" width="540">    
 [Visualizar em tela cheia](https://raw.githubusercontent.com/Corlobin/Pecomp/gh-pages/Imagens_Wiki/disciplina.png)
 
 #### Página de escolha da prova por ano
-Página de escolha de uma prova aplicada em um determinado ano. A partir da escolha do ano, o usuário será apresentado a questões que foram aplicadas na POSCOMP do ano escolhido. 
+Página de escolha de uma prova aplicada em um determinado ano. A partir da escolha do ano, o usuário será apresentado a questões que foram aplicadas na POSCOMP do ano escolhido.
 
 <img src="https://raw.githubusercontent.com/Corlobin/Pecomp/gh-pages/Imagens_Wiki/escolha_ano.png" width="540">    
 [Visualizar em tela cheia](https://raw.githubusercontent.com/Corlobin/Pecomp/gh-pages/Imagens_Wiki/escolha_ano.png)
 
 #### Página do simulado por ano
-Página contendo as questões do ano escolhido pelo usuário. O usuário poderá mostrar os comentários acerca de determinada questão e comentar sobre as questões, além de ter a possibilidade de avaliar os comentários dos usuários.
+Página contendo as questões do ano escolhido pelo usuário.
 
 <img src="https://raw.githubusercontent.com/Corlobin/Pecomp/gh-pages/Imagens_Wiki/ano.png" width="540">    
 [Visualizar em tela cheia](https://raw.githubusercontent.com/Corlobin/Pecomp/gh-pages/Imagens_Wiki/ano.png)
 
 #### Página do simulado geral
 Página contendo o simulado geral. O simulado geral será gerado a partir de questões aleatórias de todos os anos e de todas as disciplinas, não tendo uma sequência determinada. Por exemplo, pode vir sequencialmente três questões de cálculo e uma de fundamentos de computação. Desse modo, o usuário não fica focado em realizar várias questões de uma só disciplina, tendo uma aleatoriedade na realização da prova.
+Da mesma forma, temos uma página inicial onde o usuário seleciona a quantidade de questões que deseja realizar.
+
 
 <img src="https://raw.githubusercontent.com/Corlobin/Pecomp/gh-pages/Imagens_Wiki/geral.png" width="540">   
 [Visualizar em tela cheia](https://raw.githubusercontent.com/Corlobin/Pecomp/gh-pages/Imagens_Wiki/geral.png)
+
+Selecionada a quantidade de questões, é retornado um simulado com a quantidade de questões solicitada.
+
+Colocar imagem aqui******
 
 #### Página de conteúdo: livros
 Nessa página, o usuário tem acesso à diversos livros da área de computação. Podendo fazer download desses conteúdos.
@@ -127,22 +132,58 @@ O usuário tem acesso a repositórios de vídeos agrupados por disciplina, poden
 
 
 #### Página de visualização dos vídeos
-Página contendo vídeos relacionados a determinada disciplina escolhida pelo usuário. Estes vídeos podem ser assistidos em tela cheia e/ou pausados.
+Página contendo vídeos relacionados a determinada disciplina. Estes vídeos podem ser assistidos em tela cheia e/ou pausados.
 
 <img src="https://raw.githubusercontent.com/Corlobin/Pecomp/gh-pages/Imagens_Wiki/videos-calculo.png" width="540">    
 [Visualizar em tela cheia](https://raw.githubusercontent.com/Corlobin/Pecomp/gh-pages/Imagens_Wiki/videos-calculo.png)
 
 #### Página do desempenho do usuário
-Página contendo o desempenho do usuário. Nessa página, o usuário poderá visualizar o seu desempenho por matérias ( analisando a quantidade de erros que ele vem cometendo nos últimos dias ) o número de inscritos por instituição ( quantidade de alunos de determinada instituição que realizam simulados na plataforma ) e a tabela de acertos por disciplina, mostrando a curva de aprendizado. Uma funcionalidade é a visualização do perfil que está sendo apresentada nessa imagem. Em todas as páginas o usuário ao clicar na foto poderá selecionar para visualizar o perfil ou sair do sistema.
+Página contendo o desempenho individual do usuário e geral de todos os usuários do sistema. Nesta página, o usuário poderá visualizar o seu desempenho por matérias ( analisando a quantidade de erros e acertos que ele vem acumulando por matérias), assim como o desempenho geral dos usuários do sistema.
+
 
 <img src="https://raw.githubusercontent.com/Corlobin/Pecomp/gh-pages/Imagens_Wiki/desempenho.png" width="540">    
 [Visualizar em tela cheia](https://raw.githubusercontent.com/Corlobin/Pecomp/gh-pages/Imagens_Wiki/desempenho.png)
 
+#### Página de desempenho da Instituição
+Nesta página, inicialmente, é possível visualizar um gráfico com o desempenho geral de todas as Instituições cadastradas no sistema (apresentando os erros e acertos gerais). O usuário tem ainda a opção de selecionar uma Instituição para visualizar seu desempenho individual por matéria.
+
+Imagem******
+
+
 #### Página do perfil do usuário
-Página contendo o perfil do usuário. Nessa página, o usuário poderá realizar a modificação do seu perfil (alterando o nome por exemplo), mudança do email, troca de instituição e atualização da descrição do seu perfil. (Ex.: áreas de interesse no programa de mestrado/doutorado).
+Página contendo o perfil do usuário. Nesta página, o usuário poderá realizar a modificação do seu perfil (alterando o nome, por exemplo). 
 
 <img src="https://raw.githubusercontent.com/Corlobin/Pecomp/gh-pages/Imagens_Wiki/meu_perfil.png" width="540">   
 [Visualizar em tela cheia](https://raw.githubusercontent.com/Corlobin/Pecomp/gh-pages/Imagens_Wiki/meu_perfil.png)
+
+E para atualizar a foto do perfil, o usuário pode tirar uma foto instantânea pela webcam e atualizar sua imagem.
+
+Imagem ***
+
+#### Adicionar Questões
+A partir daqui temos as telas relacionadas ao administrador do sistema, que poderá cadastrar informações relevantes. 
+Nesta página, o administrador pode inserir questões para os simulados. Tendo que preencher todos os dados referentes ao enunciado da questão.
+
+Imagem *
+
+E depois os dados relacionados às alternativas das questões.
+
+Imagem *
+
+#### Adicionar Conteúdos
+Essa é uma tela de redirecionamento para os cadastros de Livros, Apostilas e Vídeos.
+
+#### Adicionar livros
+Nesta página o administrador pode cadastrar os livros com suas respectivas informações que serão listados para os usuários na página de livros.
+
+#### Adicionar apostilas
+Nesta página o administrador pode cadastrar as apostilas com suas respectivas informações que serão listadas para os usuários na página de apostilas.
+
+#### Adicionar datas
+Nesta página o administrador pode cadastrar a data de inscrição do Poscomp e a data de aplicação da prova. Ao cadastrar, o calendário de aviso de datas da página de notícias é atualizado.
+
+
+
 
 
 ### Descrição dos padrões de projeto utilizados
