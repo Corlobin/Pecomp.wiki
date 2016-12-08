@@ -27,7 +27,7 @@ O cronograma macro de sprints pode ser visualizado melhor [**aqui**](https://doc
 
 ## Backlog de histórias de usuários
 
-![](https://github.com/Corlobin/Pecomp/blob/master/Website/Imagens/backlog-pecomp.png)
-[Visualizar em tela cheia](https://raw.githubusercontent.com/Corlobin/Pecomp/master/Website/Imagens/backlog-pecomp.png)
+![](https://github.com/Corlobin/Pecomp/blob/master/Imagens_wiki/backlog-pecomp-29e90f8.png?raw=true)
+[Visualizar em tela cheia](https://github.com/Corlobin/Pecomp/blob/master/Imagens_wiki/backlog-pecomp-29e90f8.png?raw=true)
 
 ## Burndown dos sprints
