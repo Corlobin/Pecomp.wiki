@@ -10,6 +10,8 @@
 5. [Descrição da tecnologia utilizada](https://github.com/Corlobin/Pecomp/wiki/Projeto-detalhado#descri%C3%A7%C3%A3o-da-tecnologia-utilizada)
 6. [Telas do sistema](https://github.com/Corlobin/Pecomp/wiki/Projeto-detalhado#telas-do-sistema)
 7. [Descrição dos padrões utilizados](https://github.com/Corlobin/Pecomp/wiki/Projeto-detalhado#descri%C3%A7%C3%A3o-dos-padr%C3%B5es-de-projeto-utilizados)
+8. [Configuração do Projeto](https://github.com/Corlobin/Pecomp/wiki/Projeto-detalhado#telas-do-sistema)
+
 
 ### Introdução
 
@@ -214,5 +216,28 @@ Os padrões de projetos a serem utilizados no sistema estão descritos no [Enter
 2. [Facade](http://martinfowler.com/eaaCatalog/remoteFacade.html)
 3. [Session state](http://martinfowler.com/eaaCatalog/clientSessionState.html)
 4. [Singleton]()
+
+### Configuração do Projeto
+
+Para que o sistema funcione perfeitamente no computador, é necessário:
+
+1. Utilizar o Java 8
+2. Utilizar o Dynamic Web Module 3.1 
+3. Utilizar o tomcat 9 + e a última versão do Postgre
+	
+Todos as depêndencias a serem utilizados no projeto estão localizados dentro do arquivo pom.xml.
+
+É necessário também atualizar o Hibernate e rodar os primeiros scripts de inserção no banco (arquivo importa.sql localizado no src/main/resources), ele irá fazer a criação do banco. Para que isso funcione bem, troque dentro do persistence.xml a seguinte linha:
+
+`<property name="hibernate.hbm2ddl.auto" value="create-drop" />`
+
+
+Após iniciar o servidor pela primeira vez com a configuração acima, troque o create-drop para update. Não esquecendo também de atualizar o usuário e senha do banco para o do postgre utilizado.
+	
+_Observações: Para que a funcionalidade de upload de imagem no perfil do usuário funcione, é necessário realizar algumas configurações no TOMCAT. Uma vez que se o sistema estivesse em produção real seria utilizado um servidor para armazenar os arquivos de upload (livros, apostilas, imagens de perfil), no nosso caso, não tínhamos um servidor FTP disponível, então colocamos o servidor de arquivos no próprio servidor web em algum local do disco. (C:\\RESOURCES\\PASTAS)._
+_Acrescentar antes do final do server.xml a tag:_
+
+`<Context docBase="C:/resources/fotos/" path="/Pecomp/images" />`
+
 
 
