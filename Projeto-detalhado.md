@@ -210,11 +210,24 @@ Nesta página o administrador pode cadastrar a data de inscrição do Poscomp e 
 
 ### Descrição dos padrões de projeto utilizados
 
-Para implementar a funcionalidade de login do usuário utilizamos o padrão de projetos Singleton. Utilizamos também em outras páginas, para que estas sejam instanciadas apenas uma unica vez no projeto. 
+Para implementar a funcionalidade de login do usuário utilizamos o padrão de projetos **Singleton**. Utilizamos também em outras páginas, para que estas sejam instanciadas apenas uma unica vez no projeto. 
 
 <img src="https://raw.githubusercontent.com/Corlobin/Pecomp/a897bba2dcbdf608dd621c9d2fd986e1c30c8d8b/Imagens_wiki/PadraoSingleton.png" width="540">    
 [Visualizar em tela cheia](https://raw.githubusercontent.com/Corlobin/Pecomp/a897bba2dcbdf608dd621c9d2fd986e1c30c8d8b/Imagens_wiki/PadraoSingleton.png)
 
+Como podemos ver, utilizamos o @SessionScoped para definir que essa página irá ser criada uma unica vez por sessão do usuário. Utilizamos também a propriedade @ManagedProperty, para garantir que, quando um usuário entrar no sistema, ele não precisará carregar todos os dados toda hora.
+
+Utilizamos o padrão de projetos Decorator para definir uma padronização nas páginas. Dessa forma, utilizamos ele para que não seja criada a mesma página com o mesmo código, e sim, reutilizar um código existente. Essa funcionalidade foi implementada no JSF utilizando templates.
+
+
+<img src="https://raw.githubusercontent.com/Corlobin/Pecomp/master/Imagens_wiki/padraoDecorator.png" width="540">    
+[Visualizar em tela cheia](https://raw.githubusercontent.com/Corlobin/Pecomp/master/Imagens_wiki/padraoDecorator.png)
+
+
+Um outro padrão que utilizamos foi o **MVC**. Esse padrão foi explicado anteriormente com algumas modificações.
+
+<img src="https://raw.githubusercontent.com/Corlobin/Pecomp/master/Imagens_wiki/MVC.png" width="540">    
+[Visualizar em tela cheia](https://raw.githubusercontent.com/Corlobin/Pecomp/master/Imagens_wiki/MVC.png)
 
 
 
