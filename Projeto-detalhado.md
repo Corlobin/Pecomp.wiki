@@ -11,7 +11,7 @@
 6. [Telas do sistema](https://github.com/Corlobin/Pecomp/wiki/Projeto-detalhado#telas-do-sistema)
 7. [Descrição dos padrões utilizados](https://github.com/Corlobin/Pecomp/wiki/Projeto-detalhado#descri%C3%A7%C3%A3o-dos-padr%C3%B5es-de-projeto-utilizados)
 8. [Configuração do Projeto](https://github.com/Corlobin/Pecomp/wiki/Projeto-detalhado#telas-do-sistema)
-
+9. [SELENIUM - Testes](https://raw.githubusercontent.com/Corlobin/Pecomp/master/Imagens_wiki/SELENIUM.png)
 
 ### Introdução
 
@@ -253,5 +253,10 @@ _Acrescentar antes do final do server.xml a tag:_
 
 `<Context docBase="C:/resources/fotos/" path="/Pecomp/images" />`
 
+### Selenium
 
+É com imenso prazer que afirmamos que usamos o SELENIUM para realizar a automação dos testes do nosso sistema.
 
+![ORGULHO](https://raw.githubusercontent.com/Corlobin/Pecomp/master/Imagens_wiki/SELENIUM.png)
+
+FICOU MARAVILHOSO. Baixem, executem o LoginBDD e assistam o resultado. Lindo demais. 👍 
