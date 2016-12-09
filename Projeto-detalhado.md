@@ -23,7 +23,7 @@ Este documento tem como objetivo apresentar um _breview_ de como o projeto está
 Tipo do diagrama|Diagrama|Descrição
 |---------------|--------|---------
 Diagrama de casos de uso do sistema|![](https://github.com/Corlobin/Pecomp/blob/master/Imagens_wiki/CasoDeUso-c621a97.png?raw=true)|Neste diagrama podemos visualizar as funções de um usuário no sistema
-
+Diagrama de banco de dados|![](https://raw.githubusercontent.com/Corlobin/Pecomp/master/Imagens_wiki/diagramaER.png)|Neste diagrama podemos visualizar o banco de dados 
 
 
 ### Personas
