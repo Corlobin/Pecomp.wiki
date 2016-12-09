@@ -210,12 +210,13 @@ Nesta página o administrador pode cadastrar a data de inscrição do Poscomp e 
 
 ### Descrição dos padrões de projeto utilizados
 
-Os padrões de projetos a serem utilizados no sistema estão descritos no [Enterprise Application Architecture](http://martinfowler.com/eaaCatalog/).  São eles:
+Para implementar a funcionalidade de login do usuário utilizamos o padrão de projetos Singleton. Utilizamos também em outras páginas, para que estas sejam instanciadas apenas uma unica vez no projeto. 
 
-1. [Lazy load](http://martinfowler.com/eaaCatalog/lazyLoad.html)
-2. [Facade](http://martinfowler.com/eaaCatalog/remoteFacade.html)
-3. [Session state](http://martinfowler.com/eaaCatalog/clientSessionState.html)
-4. [Singleton]()
+<img src="https://raw.githubusercontent.com/Corlobin/Pecomp/a897bba2dcbdf608dd621c9d2fd986e1c30c8d8b/Imagens_wiki/PadraoSingleton.png" width="540">    
+[Visualizar em tela cheia](https://raw.githubusercontent.com/Corlobin/Pecomp/a897bba2dcbdf608dd621c9d2fd986e1c30c8d8b/Imagens_wiki/PadraoSingleton.png)
+
+
+
 
 ### Configuração do Projeto
 
