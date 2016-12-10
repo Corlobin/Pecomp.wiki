@@ -5,7 +5,7 @@
 
 1. [Project Model Canvas](https://github.com/Corlobin/Pecomp/wiki/Gest%C3%A3o-de-Projetos#project-model-canvas)
 2. [Backlog de histórias de usuários](https://github.com/Corlobin/Pecomp/wiki/Gest%C3%A3o-de-Projetos#backlog-de-hist%C3%B3rias-de-usu%C3%A1rios)
-3. [Método](https://github.com/Corlobin/Pecomp/wiki/Gest%C3%A3o-de-Projetos#metodo)
+3. [Método](https://github.com/Corlobin/Pecomp/wiki/Gest%C3%A3o-de-Projetos#m%C3%A9todo)
 
 
 ## Project Model Canvas
