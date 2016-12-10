@@ -39,6 +39,8 @@ Para formar o quadro, começamos a definir nossas tarefas a ser inseridas. As ta
 
 Podemos ver abaixo um pouco do quadro Kanban que foi utilizado pela equipe de desenvolvimento do software.
 
+![](https://github.com/Corlobin/Pecomp/blob/master/Imagens_wiki/kanban.png?raw=true)
+
 A priorização das tarefas é definida pelas tarefas que estão na parte mais superior da coluna TO DO. Sendo que os erros ficam sempre com prioridade máxima. 
 Além disso, existem etiquetas que podem ser atribuídas a algumas tarefas. Etiquetas vermelhas representam bugs, etiquetas laranjas representam melhorias e etiquetas verdes representam testes.
 Sendo que, uma etiqueta vermelha não pode ficar mais de 24 horas na coluna de WIP.
