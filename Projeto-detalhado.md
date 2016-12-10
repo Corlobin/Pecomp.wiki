@@ -55,6 +55,7 @@ Postgre SQL| Banco de Dados, versão 8.4
 Eclipse Neon | IDE de desenvolvimento	
 Facelets  | Gerenciador de templates open source
 Primefaces  | UI Framework para Java EE
+Trello | Organizador de tarefas e eventos
 
 ### Telas do sistema
 
