@@ -137,6 +137,7 @@ Postgre SQL| Banco de Dados, versão 8.4
 NetBeansIDE | IDE de desenvolvimento	
 Facelets  | Gerênciador de templates open source
 Primefaces  | UI Framework para Java EE
+Trello | Organizador de tarefas e eventos
 
 
 ### Nomenclatura dos itens de configuração
